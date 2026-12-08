@@ -1,0 +1,8 @@
+[project]
+name = "sec19-kvcache-memory-recompute"
+version = "0.1.0"
+description = "Compressed KV cache trading attention fidelity against serialized cache bytes"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
